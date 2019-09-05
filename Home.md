@@ -71,3 +71,8 @@ Fig-chocolate wrapping machie
 Fig-chocolate wrapping machine
 
 [Working of fully automated chocolate wrapping machine](https://www.youtube.com/watch?v=j9anJWGYUEw)
+
+2. HEAT SEALING OF MANUFACTURED CHOCOLATES IN PLASTIC BAG
+
+The manufactured chocolates are poured in this machine. The machine weighs mass of chocolate to be poured into one packet. Then single film of plastic is joined in both end by using the heat sealer. Now the chocolate is poured into the packet and another heat sealer at the bottom of the machine closes the packet and cuts the packets individually.
+
