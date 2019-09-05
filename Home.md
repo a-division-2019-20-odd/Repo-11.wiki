@@ -42,9 +42,18 @@ Fig-high quality chocolate packing
 	* Conveyar belts
 * 	Rollers 
 * 	Pullies
+Conveyor belts can transport products either in a straight direction or through directional changes 
+and elevation. The purpose of the belt is to provide controlled movement of the product. Belts are 
+designed in different sizes; systems used to run the belts operate in different speed ranges.
 * 	Rods
 * 	Metallic platform
 * 	Fin sealing units
+ wrap your products at high speeds with our Hayssen and PFM fin seal 
+systems. We can supply your fin seal film. It can be as simple as a clear 
+polypropylene or a custom laminate with full color printing and barrier properties 
+for gas flushing. Don't want to buy equipment? Our fin seal packaging services 
+will flow wrap very large quantities of your products. We can help with a long-
+term packaging relationship or a short term, high quantity, fast turn around Project.
 * 	Heat sealing bar
 * 	Stepper motor
 * 	Dc motor
