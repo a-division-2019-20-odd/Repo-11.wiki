@@ -47,4 +47,6 @@ Fig-chocolate wrapping machie
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20WRAPPING.jpg)
 
-Fig-chocolate wrapping machie
+Fig-chocolate wrapping machine
+
+[Working of fully automated chocolate wrapping machine](https://www.youtube.com/watch?v=j9anJWGYUEw)
