@@ -83,3 +83,5 @@ Fig-heat sealing machine
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/sealing%20process.jpg)
 
 fig-heat sealing process
+
+Building of this model as prototype requires small level of investment and it also costs less amount about 1000 to 1500 as the building materials are not money consuming. And it is small machine which does not consume more space.
