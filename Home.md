@@ -21,5 +21,8 @@ The aim of our project is to build a machine which efficiently wraps chocolates 
 
 ![Twist wrapping](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/TWIST%20WRAPPING.jpg)
 
-fig[]-twist wrapping
+fig-twist wrapping
 
+![image](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ALUMINIUM%20PACKING.jpg)
+
+fig-alluminium foil wrapping
