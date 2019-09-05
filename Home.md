@@ -59,7 +59,7 @@ Fig-high quality chocolate packing
 * 	Chocolates
 
     
-**1. FULLY AUTOMATED MACHINE USED IN PRESENT DAY INDUSTRIES**
+1. ## FULLY AUTOMATED MACHINE USED IN PRESENT DAY INDUSTRIES
 
 Fully automated machine completely reduces human efforts and is highly efficient then man which will not make mistakes while packing. If the mistakes are committed the it will correct them in no time. Automated machine can pack 300 to 400 packs per minute which is lot lesser time consumable then human. It is also aimed to pack in hyiginic manner
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20PACKING.jpg)
@@ -72,7 +72,7 @@ Fig-chocolate wrapping machine
 
 [Working of fully automated chocolate wrapping machine](https://www.youtube.com/watch?v=j9anJWGYUEw)
 
-**2. HEAT SEALING OF MANUFACTURED CHOCOLATES IN PLASTIC BAG**
+2. ## HEAT SEALING OF MANUFACTURED CHOCOLATES IN PLASTIC BAG
 
 The manufactured chocolates are poured in this machine. The machine weighs mass of chocolate to be poured into one packet. Then single film of plastic is joined in both end by using the heat sealer. Now the chocolate is poured into the packet and another heat sealer at the bottom of the machine closes the packet and cuts the packets individually.
 
@@ -88,7 +88,7 @@ Building of this model as prototype requires small level of investment and it al
 
 
  
-**3. chocolate wrapping machine Horizontal chocolate wrapping machine.**
+3. ## chocolate wrapping machine Horizontal chocolate wrapping machine.
 
   Through this machine we can wrap and seal the chocolates in decent manner without any damages to 
 the chocolates by insects or any fungus and wrapping is usefull to transport the chocolates from one place to other safely. The components used in horizontal flow wrap machines is the type of equipment uses a single roll of 
@@ -111,3 +111,30 @@ top and one on bottom,so that when they meet.the end Is sealed and cut.
 * helps to wrap the chocolates.
 
 [chocolate wrapping machine](https://www.youtube.com/watch?v=Y1TL-2JO93w)
+
+
+
+4. ## AUTOMATIC CHOCOLATE WRAPPING MACHINE:-
+packing machinery is used throughout all packing operation, involving primary packages to distribution packs. this includes many packaging processes: ,cleaning ,filling, sealing, combining, labeling, overwrapping, palletizing, packing operation can be designed for variable packing sizes and forms or for handling only uniform package, where the machinery or packing line is adjustable between production runs. certainly slow manual operation allow workers to be flexible to package variation but also some automated lines can handle significant random variation. moving from manual operation to fully automated packaging lines offers advantages to some packagers. quality can be more consistent, and throughput can be optimized.
+
+### APPLICATION
+suitable to package fragile materials demanding high accuracy, such as puffed food, crispy, rice, jelly, candy, apple dumping, chocolate, pet food, crispy. 
+
+## advantages 
+* high flexibility through fast changeovers
+* high availability
+* space saving because of compact built
+
+
+## types of packing machines
+here are the various types of food packing machine
+* vacuum packaging machine
+* biscuit packing machine
+* bunding food packaging equipment. bagging machine. closing machines. capping machines. accumulation machinery.
+## ![image1](https://github.com/siddhanth14/siddhanth/blob/master/eephotos.jpg)
+
+fig-automatic chocolate wrapping machine
+
+
+
+
