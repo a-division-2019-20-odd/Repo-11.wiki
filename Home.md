@@ -26,3 +26,7 @@ fig-twist wrapping
 ![image](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ALUMINIUM%20PACKING.jpg)
 
 fig-alluminium foil wrapping
+
+![fold](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/PAPER%20FOLD.jpg)
+
+fig-paper fold packing
