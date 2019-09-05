@@ -23,10 +23,17 @@ The aim of our project is to build a machine which efficiently wraps chocolates 
 
 fig-twist wrapping
 
+
 ![image](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ALUMINIUM%20PACKING.jpg)
 
 fig-alluminium foil wrapping
 
+
 ![fold](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/PAPER%20FOLD.jpg)
 
 fig-paper fold packing
+
+
+![high quality](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/HIGH%20QUALITY.jpg)
+
+fig-high quality chocolate packing
