@@ -19,4 +19,7 @@ The aim of our project is to build a machine which efficiently wraps chocolates 
  In the present trailing market and industries there is large scale production of chocolates which is commercialised. And large scale production requires fully automated, highly efficient,perfectly packed,&also the wrapper is designed in such a way that it attracts more number of costomers. Wrapping in industries involves more than one step and more than one stages and they also different type of packaging styles.
 * some of the different packing styles
 
+![Twist wrapping](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/TWIST%20WRAPPING.jpg)
+
+fig[]-twist wrapping
 
