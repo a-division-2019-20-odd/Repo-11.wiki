@@ -59,7 +59,7 @@ Fig-high quality chocolate packing
 * 	Chocolates
 
     
-1. FULLY AUTOMATED MACHINE USED IN PRESENT DAY INDUSTRIES
+**1. FULLY AUTOMATED MACHINE USED IN PRESENT DAY INDUSTRIES**
 
 Fully automated machine completely reduces human efforts and is highly efficient then man which will not make mistakes while packing. If the mistakes are committed the it will correct them in no time. Automated machine can pack 300 to 400 packs per minute which is lot lesser time consumable then human. It is also aimed to pack in hyiginic manner
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20PACKING.jpg)
@@ -72,7 +72,7 @@ Fig-chocolate wrapping machine
 
 [Working of fully automated chocolate wrapping machine](https://www.youtube.com/watch?v=j9anJWGYUEw)
 
-2. HEAT SEALING OF MANUFACTURED CHOCOLATES IN PLASTIC BAG
+**2. HEAT SEALING OF MANUFACTURED CHOCOLATES IN PLASTIC BAG**
 
 The manufactured chocolates are poured in this machine. The machine weighs mass of chocolate to be poured into one packet. Then single film of plastic is joined in both end by using the heat sealer. Now the chocolate is poured into the packet and another heat sealer at the bottom of the machine closes the packet and cuts the packets individually.
 
@@ -88,7 +88,7 @@ Building of this model as prototype requires small level of investment and it al
 
 
  
-3. chocolate wrapping machine Horizontal chocolate wrapping machine.
+**3. chocolate wrapping machine Horizontal chocolate wrapping machine.**
 
   Through this machine we can wrap and seal the chocolates in decent manner without any damages to 
 the chocolates by insects or any fungus and wrapping is usefull to transport the chocolates from one place to other safely. The components used in horizontal flow wrap machines is the type of equipment uses a single roll of 
