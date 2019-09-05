@@ -39,8 +39,26 @@ Fig-paper fold packing
 Fig-high quality chocolate packing
 
 ## GENARAL COMPONENTS USED IN BUILDING PAPER BAG MACKING MACHINE
+	* Conveyar belts
+* 	Rollers 
+* 	Pullies
+* 	Rods
+* 	Metallic platform
+* 	Fin sealing units
+* 	Heat sealing bar
+* 	Stepper motor
+* 	Dc motor
+* 	Led lights
+* 	Wires
+* 	Switches
+* 	Cutting tools
+* 	Plastic wrappers
+* 	Aluminium foil
+* 	Wooden planks
+* 	Discharge belts
+* 	Chocolates
 
-
+    
 1. FULLY AUTOMATED MACHINE USED IN PRESENT DAY INDUSTRIES
 
 Fully automated machine completely reduces human efforts and is highly efficient then man which will not make mistakes while packing. If the mistakes are committed the it will correct them in no time. Automated machine can pack 300 to 400 packs per minute which is lot lesser time consumable then human. It is also aimed to pack in hyiginic manner
