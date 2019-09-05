@@ -76,6 +76,10 @@ Fig-chocolate wrapping machine
 
 The manufactured chocolates are poured in this machine. The machine weighs mass of chocolate to be poured into one packet. Then single film of plastic is joined in both end by using the heat sealer. Now the chocolate is poured into the packet and another heat sealer at the bottom of the machine closes the packet and cuts the packets individually.
 
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/heat%20sealing.jpg)
+[](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/heat%20sealing.jpg)
 
 Fig-heat sealing machine
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/sealing%20process.jpg)
+
+fig-heat sealing process
