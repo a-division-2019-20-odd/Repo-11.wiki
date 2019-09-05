@@ -45,3 +45,6 @@ Fully automated machine completely reduces human efforts and is highly efficient
 
 Fig-chocolate wrapping machie
 
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20WRAPPING.jpg)
+
+Fig-chocolate wrapping machie
