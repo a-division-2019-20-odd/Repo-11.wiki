@@ -14,6 +14,18 @@
 The aim of our project is to build a machine which efficiently wraps chocolates in less power consumable manner, durable and economically affordable.
 ## BACKGROUND
  A small home food outlet has requested us to design a chocolate wrapping machine for their chocolates. Buying an automatic machine for large amount of money is uneconomical, thus the target goal is to build machine in less money. Packaging of chocolates by hand takes minimum of 1 minute and 2 workers. Our machine must be able wrap chocolate in 20-30 seconds. Also there is lack of consistency when wrapping by hand, and the machine is designed to not make mistakes, which would require re wrapping.
+
+SOME OF THE DIY PROJECT WEBSITES
+1. www.electronicsfree.com
+2. www.DIY.engineering.com
+3. www.Quora.com
+4. chocolate wrapping machine manufacture(youtube)
+5. machining info(youtube)
+6. www.electonichub.com
+7. ww.Elprous.com
+8. Mechmantra projects.(youtube)
+9. www.ijariie.com
+
 ## EXISTING SOLUTION FOR NEED STATEMENT
  In the present trailing market and industries there is large scale production of chocolates which is commercialised. And large scale production requires fully automated, highly efficient,perfectly packed,&also the wrapper is designed in such a way that it attracts more number of costomers. Wrapping in industries involves more than one step and more than one stages and they also different type of packaging styles.
 
