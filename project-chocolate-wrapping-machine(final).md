@@ -212,9 +212,10 @@ There are different types of wrappers that you can use in the wrapping process.T
 After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size.After that it moves the wrapped chocolates on to the sealing stage.The wrapping process may be in the form of
 
 **Sealing the Chocolate Wrappers**
+
 At this point, the machine will automatically seal the loose ends of the chocolate wrappers.The sealing may be in form of laser heating, or the use of glue.
 
-** Printing the Chocolate Wrappers**
+**Printing the Chocolate Wrappers**
 
 The wrapping process comes to an end with the decoration of the wrappers.The printers make different impressions and designs on the wrappers.It also includes the manufacturing and expiry dates on the wrappers.
 
