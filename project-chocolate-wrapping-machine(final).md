@@ -198,7 +198,7 @@ Fig10-foil wrapped chocolate
 |18|STOP RINGS||http://www.comintec.com/en/project/stop-rings-washers/|
 |19|VARIABLE SPEED PULLEYS AND MOTOR SLIDE BASES||http://www.comintec.com/en/project/variable-speed-pulleys-and-motor-slide-bases/|
 
-## STAGES INVOLVED IN CHOCOLATE WRAPPING MACHINE
+## STAGES INVOLVED IN CHOCOLATE WRAPPING 
 **Preparing the main ingridients**
 
  The main ingredients are the chocolate and the wrappers.In a complete production line, you will find different types of machines performing different functions. the chocolate wrapping machine receives complete chocolate from the production line.At the same time, you will load the chocolate wrappers onto the wrappers hopper.Ensure that the machine is in proper working condition before switching it on.
