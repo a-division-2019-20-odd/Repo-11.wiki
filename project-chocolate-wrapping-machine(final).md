@@ -240,3 +240,5 @@ Automated machine is electrical,mechanical and software related components all c
 Therefore the cost of these machine may vary from 2 lacks to 3 lacks.
 These cost estimation is written on the basis of some of the online machine selling websites mentioned below. 
 [https://www.alibaba.com/showroom/chocolate+packaging+machine.html?fsb=y&IndexArea=product_en&CatId=&SearchText=chocolate+packaging+machine&isGalleryList=G ](LINK)
+
+## REFERENCES
