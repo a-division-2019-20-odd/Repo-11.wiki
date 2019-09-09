@@ -62,10 +62,7 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 1. Code reader and marker
 2. Malfunction alarm
 3. touch screen to control functions
-4. Back up batteries for the machine to function for atleast 10 hours
+4. Back up batteries for the machine to function for  10 hours.
 
 ## Problem Definition Version 1.3
-Design a chocolate wrapping which is safe ,with a minimum life of 5 years for a small enterprise.The machine should be made with a budget rs 4000 and has to be delivered within 2 months.The machine should be automated,user friendly and eco friendly .It has to be equipped with a touch screen to read inputs,an alerting system in the form of an alarm to notify when the production is over and the packaging material is about to get over.The machine should have a code reader ,code marker,the machine should be equipped with a malfunction alarm .the machine should have backup batteries which functions for 10 hours. the size of the machine should not exceed 2ft by 3ft,it should have a production rate of 100 units per hour.
-the machine can be portable and it has be rugged with an aesthetic look.
-
-  
+Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft by 3ft and should produce 60 chocolates per hour.The machine should display the process taking place and the inputs that we entred,an alerting alarm after the end of process,and the machine should be eqipped with 10 hour of standby battery for function even if electricity supply is not there.
