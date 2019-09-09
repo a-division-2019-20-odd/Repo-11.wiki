@@ -140,48 +140,48 @@ If it is necessary, we can put some boosters into the vacuum package, such as ph
 
 ![image](http://img.jeawincdn.com/resource/upfiles/68/images/news/the-working-principle-of-food-vacuum-sealer-machine-1.jpg)
 
-Fig 8-
+Fig 8-vaccum packed food[9]
 
 ## DIFFERENT WAYS OF CHOCOLATE WRAPPING
 **BANDING**
 
-This involves wrapping a band of wrapping materials around the chocolate.Also, the sealing process can either be in the form of heat or glue.The banding paper or film has to be relatively thick or stiff such as high density polythene.
+This involves wrapping a band of wrapping materials around the chocolate.Also, the sealing process can either be in the form of heat or glue.The banding paper or film has to be relatively thick or stiff such as high density polythene.[10]
 
 ![banding](https://camo.githubusercontent.com/b3d0b03996877a26a1ce8ce506421a95dd3f490b/68747470733a2f2f692e7974696d672e636f6d2f76692f596c6e39304d64554334412f6d617872657364656661756c742e6a7067)
 
-Fig-banded chocolate
+Fig-banded chocolate[11]
 
 **SLEEVE WRAPPING**
 
-This involves the use of one or two reels of film to form or enrobe a web around the chocolate.You may use a loose piece of film and then shrink it tight by applying heat.The wrapping material in use can be low density polypropylene material with a thickness of about 30 to 120 microns.
+This involves the use of one or two reels of film to form or enrobe a web around the chocolate.You may use a loose piece of film and then shrink it tight by applying heat.The wrapping material in use can be low density polypropylene material with a thickness of about 30 to 120 microns.[10]
 
 ![sleeve](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ALUMINIUM%20PACKING.jpg)
 
-fig-sleev packed chocolate
+fig-sleev packed chocolate[11]
 
 **FOLD WRAPPING**
 
-In this case, the machine wraps an aluminum or paper around the chocolate without a heat seal.It is a wrapping method you can employ when you think there is a danger of heat destroying the chocolate.
+In this case, the machine wraps an aluminum or paper around the chocolate without a heat seal.It is a wrapping method you can employ when you think there is a danger of heat destroying the chocolate.[10]
 
 ![fold](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/PAPER%20FOLD.jpg)
 
-Fig-fold wrapped chocolate
+Fig-fold wrapped chocolate[11]
 
 **TWIST WRAPPING**
 
-It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.
+It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.[10]
 
 ![twist](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/TWIST%20WRAPPING.jpg)
 
-Fig-twist wrapped chocolate
+Fig-twist wrapped chocolate[11]
 
 **FOIL AND BAND WRAPPING**
 
-It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.
+It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.[10]
 
 ![foil](https://i.pinimg.com/736x/fc/25/c1/fc25c118934da2f0fc4be3a12edd8055.jpg)
                  
-Fig10-foil wrapped chocolate
+Fig10-foil wrapped chocolate[11]
 
 ## GENERAL COMPONENTS USED IN BUILDING CHOCOLATE WRAPPING MACHINE
 
@@ -210,7 +210,7 @@ Fig10-foil wrapped chocolate
 ## STAGES INVOLVED IN CHOCOLATE WRAPPING 
 **Preparing the main ingridients**
 
- The main ingredients are the chocolate and the wrappers.In a complete production line, you will find different types of machines performing different functions. the chocolate wrapping machine receives complete chocolate from the production line.At the same time, you will load the chocolate wrappers onto the wrappers hopper.Ensure that the machine is in proper working condition before switching it on.
+ The main ingredients are the chocolate and the wrappers.In a complete production line, you will find different types of machines performing different functions. the chocolate wrapping machine receives complete chocolate from the production line.At the same time, you will load the chocolate wrappers onto the wrappers hopper.Ensure that the machine is in proper working condition before switching it on.[12]
 
  **Wrapping the Chocolates**
 
@@ -230,7 +230,7 @@ The wrapping process comes to an end with the decoration of the wrappers.The pri
 
 **Packaging the Chocolate**
 
-As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.You should also confirm the prints on the wrappers making sure they meet your requirements.After that, the machine can automatically package them into different cartons.
+As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.You should also confirm the prints on the wrappers making sure they meet your requirements.After that, the machine can automatically package them into different cartons.[12]
 
 ## COST FOR FINAL EXISTING MACHINE
 Automated machine is electrical,mechanical and software related components all combined and assembled in one to perform the major function of packing. To design these type of models it requires more experienced people who are expert in designinG. Building of such  machine requires perfect quality of matierails which can even perform function in stress condition also. 
@@ -239,3 +239,28 @@ These cost estimation is written on the basis of some of the online machine sell
 [https://www.alibaba.com/showroom/chocolate+packaging+machine.html?fsb=y&IndexArea=product_en&CatId=&SearchText=chocolate+packaging+machine&isGalleryList=G ](LINK)
 
 ## REFERENCES
+
+[1]-Based on document of university of akron
+
+[2]-https://www.google.com/search?rlz=1C1CHBF_enIN824IN825&biw=1070&bih=795&tbm=isch&sxsrf=ACYBGNRsCHw8OS8m3Soqzha0_q4wwGKQjQ%3A1567989760094&sa=1&ei=AKB1XbC6BcjxvATUwLfICA&q=fully+automatic+chocolate+wrapping+machine+wikipedia&oq=fully+automatic+chocolate+wrapping+machine+wikipedia&gs_l=img.3...11670.16200..16815...0.0..0.194.2214.0j15......0....1..gws-wiz-img.F6rCjmklTOM&ved=0ahUKEwiwuqWFwcLkAhXIOI8KHVTgDYkQ4dUDCAY&uact=5
+
+[3]-
+https://www.alibaba.com/product-detail/Diy-Toner-Mini-Packing-Machine-For_62145163806.html?spm=a2700.7724857.normalList.97.72275af90bpdDc
+
+[4]-http://www.omori.co.in/images/1.png
+
+[5]-chocolate wrapping wiki
+
+[6]-http://www.redpackmaschinen.de/wp-content/uploads/2016/08/Redpack-mc-9081-783x398.jpg
+
+[7]-vaccum packing wiki
+
+[8]-https://ae01.alicdn.com/kf/HTB1JrA5NFXXXXXmXpXXq6xXFXXXO/Automatic-Electric-Vacuum-Packing-Machine-Food-Vacuum-Sealer-Bags-Machine-Portable-Household-Vacuum-Packing-Machine-For.jpg
+
+[9]-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmcZOQlfTLryK2RTc1DbdPMF1aTuFsGLC5SZXEY_MT0rS7WIV
+
+[10]-https://www.saintytec.com/chocolate-wrapping-machine/
+
+[11]-https://www.google.com/search?q=chocolates&rlz=1C1CHBF_enIN824IN825&sxsrf=ACYBGNT07tuBhPxHau8KxTsM9VzI99jqIg:1567989589580&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjUgP6zwMLkAhVOf30KHQOuD78Q_AUIEigB&biw=1536&bih=792
+
+[12]-https://www.comintec.com/en/products/?gclid=Cj0KCQjwqs3rBRCdARIsADe1pfSf1OvUamYdkQ1Hh6NpOJc_aHQZ4gAVtUPwEfI7QEY7-4qFSoCV570aArRKEALw_wcB
