@@ -19,7 +19,7 @@
 |12.what type of wrapping materials sh
 ould be used?|     aluminium foil      |    -      |    yes    |     -     |
 |13.what is the expected rate of production?|100 units per hour|  -   |    -  | yes|
-
+|14.when machine should be delivered|within 2 months once ordered|  |   |yes|
 ## THE OBJECTIVES
      1.User Friendly
 
@@ -66,5 +66,6 @@ Design a chocolate wrapping machine which is safe,with a minimum life of 5 years
 
 ## Problem Definition Version 1.3
 Design a chocolate wrapping which is safe ,with a minimum life of 5 years for a small enterprise.The machine should be made with a budget rs 4000 and has to be delivered within 2 months.The machine should be automated,user friendly and eco friendly .It has to be equipped with a touch screen to read inputs,an alerting system in the form of an alarm to notify when the production is over and the packaging material is about to get over.
+ 1.code reader and marker
 
   
