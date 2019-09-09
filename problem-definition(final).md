@@ -51,11 +51,11 @@ ould be used?|     aluminium foil      |    -      |    yes    |     -     |
 1. The budget of the machine is 4000
 2. The size of the machine should not exceed 2ft*3ft
 3. The thickness of the wrapping should be 0.5mm
-4. The production rate of the machine should be 100 units per hour
+4. The production rate of the machine should be 60 units per hour
 5. life span of the machine should be 5 years or greater
 
 ## Problem Definition Version 1.2
-Design a chocolate wrapping machine which is safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The machine should be automated,user friendly and it should have a production rate of 100 units. The machine can be portable and it has to be rugged with an aesthetic look.
+Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft by 3ft and should produce 60 chocolates per hour.
  
 ## THE FUNCIONS ARE:
  
