@@ -41,12 +41,13 @@ Sushant n
      
 1.User Friendly
 
-2.Automation
+2.Automatic
 
 3.Eco Friendly
 
 4.Portable
    
+
 ## PAIR-WISE COMPARISON  CHART:(PCC)
 |objective |User Friendly|automation|eco friendly|portable|
 |----------|------|------------|-------------|----------|
@@ -54,6 +55,7 @@ Sushant n
 |automation     |   1  |      -      |     1      |   1       |
 |eco friendly   |  1   |       0     |     -       |    1      |
 |portable       |  0    |        1    |      0      |     -     |
+
 ## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE:
 
 1.Automated
