@@ -18,7 +18,7 @@ Sushant n
 |----------------|------|---------|--------|----------|
 |1.what should be the cost of the machine?             | 4000     |-        |  -    |yes          |
 |2. what should be the size of the machine?             |  2ft x 4 ft  |  -      |  -     |   yes     |
-|3.which type of indicators do u prefer?               | beep sound     |     -    |    yes    | -         |
+|3.how the user should be informed upon completion of task?             | beep sound     |     -    |    yes    | -         |
 |4.should be the machine automatic or portable?               | automatic     | yes        | -       |    -      |
 |5.material used to build the machine?               |  metal    |    -     |     -   |     yes     |
 |6.quality of the machine?                |steady and good quality    |  yes       |  -      |    -      |
