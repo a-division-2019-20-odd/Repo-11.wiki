@@ -15,7 +15,7 @@ The aim of our project is to build a machine which efficiently wraps chocolates 
 ## BACKGROUND
  A small home food outlet has requested us to design a chocolate wrapping machine for their chocolates. Buying an automatic machine for large amount of money is uneconomical, thus the target goal is to build machine in less money. Packaging of chocolates by hand takes minimum of 1 minute and 2 workers. Our machine must be able wrap chocolate in 20-30 seconds. Also there is lack of consistency when wrapping by hand, and the machine is designed to not make mistakes, which would require re wrapping.[1]
 
-## SOME OF THE DIY PROJECT WEBSITES
+SOME OF THE DIY PROJECT WEBSITES
 1. www.electronicsfree.com
 2. www.DIY.engineering.com
 3. www.Quora.com
@@ -34,11 +34,11 @@ The aim of our project is to build a machine which efficiently wraps chocolates 
 Fully automated machine completely reduces human efforts and is highly efficient then man which will not make mistakes while packing. If the mistakes are committed the it will correct them in no time. Automated machine can pack 300 to 400 packs per minute which is lot lesser time consumable then human. It is also aimed to pack in hyiginic manner
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20PACKING.jpg)
 
-Fig1-chocolate wrapping machine[]
+Fig1-chocolate wrapping machine[2]
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20WRAPPING.jpg)
 
-Fig2-chocolate wrapping machine[]
+Fig2-chocolate wrapping machine[2]
 
 [Working of fully automated chocolate wrapping machine](https://www.youtube.com/watch?v=j9anJWGYUE
 
@@ -46,13 +46,10 @@ Fig2-chocolate wrapping machine[]
 
 The manufactured chocolates are poured in this machine. The machine weighs mass of chocolate to be poured into one packet. Then single film of plastic is joined in both end by using the heat sealer. Now the chocolate is poured into the packet and another heat sealer at the bottom of the machine closes the packet and cuts the packets individually.
 
-[](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/heat%20sealing.jpg)
-
-Fig3-heat sealing machine
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/sealing%20process.jpg)
 
-Fig4-heat sealing process
+Fig3-heat sealing process[3]
 
 Building of this model as prototype requires small level of investment and it also costs less amount about 1000 to 1500 as the building materials are not money consuming. And it is small machine which does not consume more space.
 
@@ -72,20 +69,20 @@ top and one on bottom,so that when they meet.the end Is sealed and cut.
 
 ![image](http://sc02.alicdn.com/kf/HTB1DvqWafLsK1Rjy0Fbq6xSEXXaW/200461327/HTB1DvqWafLsK1Rjy0Fbq6xSEXXaW.jpg)
 
-Fig5-
+Fig4-horizontal chocolate wrapping machine[4]
 
 
 
 
  ![img](https://image.made-in-china.com/2f0j00RsjTDoQzVWrP/Food-Packing-Machine-for-Chocolate-Bar-with-Double-Film-Shaft.jpg)
 
-Fig-6
+Fig 5-horizontal chocolate wrapping machine[4]
 
 ## advantages
 * excellent wrapping quality.
 * wrapping in one packing materialis glued.
 * use of different types of wrapping materials.
-* helps to wrap the chocolates.
+* helps to wrap the chocolates.[5]
 
 [chocolate wrapping machine](https://www.youtube.com/watch?v=Y1TL-2JO93w)
 
@@ -110,21 +107,21 @@ here are the various types of food packing machine
 * bunding food packaging equipment. bagging machine. closing machines. capping machines. accumulation machinery.
 ## ![image1](https://github.com/siddhanth14/siddhanth/blob/master/eephotos.jpg)
 
-Fig7-automatic chocolate wrapping machine
+Fig6-automatic chocolate wrapping machine[6]
 
 
 
 ## 5-vaccum-packing 
 
-Vacuum packing is a method of packaging that removes air from the package prior to sealing. This method involves (manually or automatically) placing items in a plastic film package, removing air from inside, and sealing the package.[1] Shrink film is sometimes used to have a tight fit to the contents. The intent of vacuum packing is usually to remove oxygen from the container to extend the shelf life of foods and, with flexible package forms, to reduce the volume of the contents and package.[2]
-Vacuum packing reduces atmospheric oxygen, limiting the growth of aerobic bacteria or fungi, and preventing the evaporation of volatile components. It is also commonly used to store dry foods over a long period of time, such as cereals, nuts, cured meats, cheese, smoked fish, coffee, and potato chips (crisps). On a more short term basis, vacuum packing can also be used to store fresh foods, such as vegetables, meats, and liquids, because it inhibits bacterial growth.
+Vacuum packing is a method of packaging that removes air from the package prior to sealing. This method involves (manually or automatically) placing items in a plastic film package, removing air from inside, and sealing the package. Shrink film is sometimes used to have a tight fit to the contents. The intent of vacuum packing is usually to remove oxygen from the container to extend the shelf life of foods and, with flexible package forms, to reduce the volume of the contents and package.
+Vacuum packing reduces atmospheric oxygen, limiting the growth of aerobic bacteria or fungi, and preventing the evaporation of volatile components. It is also commonly used to store dry foods over a long period of time, such as cereals, nuts, cured meats, cheese, smoked fish, coffee, and potato chips (crisps). On a more short term basis, vacuum packing can also be used to store fresh foods, such as vegetables, meats, and liquids, because it inhibits bacterial growth.[7]
 
 Vacuum packing greatly reduces the bulk of non-food items. For example, clothing and bedding can be stored in bags evacuated with a domestic vacuum cleaneror a dedicated vacuum sealer. This technique is sometimes used to compact household waste, for example where a charge is made for each full bag collected.
 Vacuum packaging products, using plastic bags, canisters, bottles, or mason jars, are available for home use.
 For delicate food items which might be crushed by the vacuum packing process (such as potato chips), an alternative is to replace the interior gas with nitrogen. This has the same effect of inhibiting deterioration due to the removal of oxygen
 ![image](https://ae01.alicdn.com/kf/HTB1JrA5NFXXXXXmXpXXq6xXFXXXO/Automatic-Electric-Vacuum-Packing-Machine-Food-Vacuum-Sealer-Bags-Machine-Portable-Household-Vacuum-Packing-Machine-For.jpg)
 
-Fig8-vaccum packing
+Fig 7-vaccum packing[8]
 
 
 
@@ -143,7 +140,7 @@ If it is necessary, we can put some boosters into the vacuum package, such as ph
 
 ![image](http://img.jeawincdn.com/resource/upfiles/68/images/news/the-working-principle-of-food-vacuum-sealer-machine-1.jpg)
 
-Fig9-
+Fig 8-
 
 ## DIFFERENT WAYS OF CHOCOLATE WRAPPING
 **BANDING**
