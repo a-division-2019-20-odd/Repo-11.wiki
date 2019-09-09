@@ -70,7 +70,7 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
  
 1. Code reader and marker
 2. Malfunction alarm and process comletion alaram
-3. touch screen to control functions
+3. keys to control functions and display pannel
 4. Back up batteries for the machine to function for  10 hours.
 5. should be able to sense the shape of chocolate
 
