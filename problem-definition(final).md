@@ -28,7 +28,7 @@ Sushant n
 |10.which enterprise is the machine being used for?|small         |  yes    |    -     |    -    |  
 |11.how do you want the machine to take inputs? |key bord input     |    -     |  yes      |    -      |
 |12.what type of wrapping materials should be used?|     aluminium foil      |    -      |    yes    |     -     |
-|13.what is the expected rate of production?|100 units per hour|  -   |    -  | yes|
+|13.what is the expected rate of production?|60 units per hour|  -   |    -  | yes|
 |14.when machine should be delivered|within 2 months once ordered|  |   |yes|
 
 |obseravtion and from survey|requirements|
