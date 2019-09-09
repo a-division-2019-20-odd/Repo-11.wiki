@@ -16,10 +16,16 @@
 |9.should it be displayed?               |  yes    |   -      |     yes   |  -        |
 |10.which enterprise is the machine being used for?|small         |  yes    |    -     |    -    |  
 |11.how do you want the machine to take inputs? |touch screen      |    -     |  yes      |    -      |
-|12.what type of wrapping materials sh
-ould be used?|     aluminium foil      |    -      |    yes    |     -     |
+|12.what type of wrapping materials should be used?|     aluminium foil      |    -      |    yes    |     -     |
 |13.what is the expected rate of production?|100 units per hour|  -   |    -  | yes|
 |14.when machine should be delivered|within 2 months once ordered|  |   |yes|
+
+|obseravtion and from survey|requirements|
+|------|-----|
+|DIY chocolate wrapping machine cost|the machine cost should range from 3500-4000|
+|genarally used techniqe for wrapping|twist wrapping|
+|generally used wrapper|plastic and alluminium foil|
+
 ## THE OBJECTIVES
      1.User Friendly
 
@@ -46,7 +52,8 @@ ould be used?|     aluminium foil      |    -      |    yes    |     -     |
        4.portable
 
 ##  Problem Definition Version 1.1
- Design a chocolate wrapping machine which is safe to use for a small enterprise .The machine should be automated ,ecofriendly and user friendly . The machine can be portable and should look decent.
+ Design a chocolate wrapping machine which is fully automatic and should do no harm to environment which is easy to use and can be transported with ease
+
 ## THE CONSTRAINTS ARE:
 1. The budget of the machine is 4000
 2. The size of the machine should not exceed 2ft*3ft
@@ -55,7 +62,7 @@ ould be used?|     aluminium foil      |    -      |    yes    |     -     |
 5. life span of the machine should be 5 years or greater
 
 ## Problem Definition Version 1.2
-Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft by 3ft and should produce 60 chocolates per hour.
+Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft x 3ft and should produce 60 chocolates per hour.
  
 ## THE FUNCIONS ARE:
  
@@ -63,6 +70,7 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 2. Malfunction alarm
 3. touch screen to control functions
 4. Back up batteries for the machine to function for  10 hours.
+5.should be able to sense the shape of chocolate
 
 ## Problem Definition Version 1.3
-Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft by 3ft and should produce 60 chocolates per hour.The machine should display the process taking place and the inputs that we entred,an alerting alarm after the end of process,and the machine should be eqipped with 10 hour of standby battery for function even if electricity supply is not there.
+Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft by 3ft and should produce 60 chocolates per hour.The machine should display the process taking place and the inputs that we entred,an alerting alarm after the end of process,the machine should be able to sense the shape of chocolate ,and the machine should be eqipped with 10 hour of standby battery for function even if electricity supply is not there.
