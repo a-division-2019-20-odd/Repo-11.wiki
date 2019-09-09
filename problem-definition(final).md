@@ -27,13 +27,14 @@
 |generally used wrapper|plastic and alluminium foil|
 
 ## THE OBJECTIVES
-     1.User Friendly
+     
+1.User Friendly
 
-     2.Automation
+2.Automation
 
-     3.Eco Friendly
+3.Eco Friendly
 
-     4.Portable
+4.Portable
    
 ## PAIR-WISE COMPARISON  CHART:(PCC)
 |objective |User Friendly|automation|eco friendly|portable|
@@ -43,13 +44,14 @@
 |eco friendly   |  1   |       0     |     -       |    1      |
 |portable       |  0    |        1    |      0      |     -     |
 ## THE OBJECTIVES IN DECREASING ORDER OF IMPORTANCE:
-       1.Automation
- 
-       2.Eco Friendly
 
-       3.User Friendly
+1.Automated
 
-       4.portable
+2.Eco Friendly
+
+3.User Friendly
+
+4.portable
 
 ##  Problem Definition Version 1.1
  Design a chocolate wrapping machine which is fully automatic and should do no harm to environment which is easy to use and can be transported with ease
@@ -67,10 +69,10 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 ## THE FUNCIONS ARE:
  
 1. Code reader and marker
-2. Malfunction alarm
+2. Malfunction alarm and process comletion alaram
 3. touch screen to control functions
 4. Back up batteries for the machine to function for  10 hours.
-5.should be able to sense the shape of chocolate
+5. should be able to sense the shape of chocolate
 
 ## Problem Definition Version 1.3
 Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft by 3ft and should produce 60 chocolates per hour.The machine should display the process taking place and the inputs that we entred,an alerting alarm after the end of process,the machine should be able to sense the shape of chocolate ,and the machine should be eqipped with 10 hour of standby battery for function even if electricity supply is not there.
