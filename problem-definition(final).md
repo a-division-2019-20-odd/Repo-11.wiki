@@ -71,7 +71,7 @@ Sushant n
 
 ## THE CONSTRAINTS ARE:
 1. The cost of the machine is 4000
-2. The size of the machine should not exceed 2ft*4ft*2ft
+2. The dimensions of the machine should be 2ft*4ft*2ft
 3. The thickness of the wrapping should be 0.5mm
 4. The type of meterial used for wrapping should be alluminium foil
 5. Type of wrapping should be twist wrapping
@@ -83,12 +83,16 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
  
 ## THE FUNCIONS ARE:
  
-1. Input reader and display
-2. Malfunction alarm and process comletion alaram
-3. keys to control functions and display pannel
-4. Back up batteries for the machine to function for  10 hours.
-5. should be able to sense the shape of chocolate
-6. 
+1.storage of wrapping material. 
+2.LED indication of starting of machine
+3.The machine should be able to sense the chocoalte
+4.The machine should draw the alluminium wrapping foil.
+5.Cutting of the wrapping foil in predefined sizes
+6.twist wrapping of the chocolate
+7.the machine should produce beep sound upon compleation of the wrapping of chocolates
+8.The  machine should have container to store the wrapped chocolates
+
+
 
 ## Problem Definition Version 1.3
 Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe,with a minimum life of 5 years for a small enterprise. The machine has to be made with a budget of 4000rs and it has to be delivered within 2 months.The size of machine should be 2ft x 4ft and should produce 60 chocolates per hour.The machine should display the process taking place and the inputs that we entred,an alerting alarm after the end of process,the machine should be able to sense the shape of chocolate ,and the machine should be eqipped with 10 hour of standby battery for function even if electricity supply is not there.
