@@ -20,7 +20,7 @@
 
 10)LED indication for process completition
 
-|sl.no|User of interaction|System Behaviour|
+|S.No|User of interaction|System Behaviour|
 |-----|-----------------|---------------|
 |1|switching the machine on|accepting the input|
 | |                        |machine starts|
