@@ -26,4 +26,6 @@
 | |                        |machine starts|
 | |                        |LED indication|
 | |                        |drawing the chocolate|
-|2|getting pre-cut wrapping material|
+|2|getting pre-cut wrapping material|            |
+| |                                 |wrapping the chocolate dispensing the chocolate|
+| |collectingthe chocolate|                        |
