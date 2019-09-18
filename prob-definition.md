@@ -1,7 +1,7 @@
 # MORPHOLOGICAL CHART
 |SL NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|------|-----|-----|-----|-----|
-|1|**SWITCHING ON**|SWITCH![SWITCH](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/switch.png)|LEVER|CRANK|KEYBOARD INPUT|
+|1|**SWITCHING ON**|SWITCH![SWITCH](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/switch.png)|LEVER![LEVER](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/lever.png)|CRANK|KEYBOARD INPUT|
 |2|**ENERGY SUPPLY**|DIRECT CURRENT|ALTERNATING CURRENT|BATTERY STORAGE|- - -|
 |3|**LOADING CHOCOLATE**|CONVEYAR BELT|HAND|RAMP|ROBOTIC ARM|
 |4|**LOADING WRAPPER**|BY HAND|CONVEYAR BELT|HAND|RAMP|
