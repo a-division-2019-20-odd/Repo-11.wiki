@@ -53,3 +53,27 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 |6|**WRAPPING CHOCOLATE**|TWIST WRAPPING![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/TWIST%20WRAPPING.jpg)|HEAT SEALING![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/heat%20choco.jpg)|GLUING![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/PAPER%20FOLD.jpg)|SEALING![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/sealing.jpg)|
 |7|**INDICATION OF PROCESS COMPLETION**|LED![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/LED.jpg)|BEEP![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/beep.png)|BUZZER![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/BUzzer.jpg)|ALARM![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/alarm.jpg)|
 |8|**UNLOADING OF WRAPPED MATERIAL**|HAND![hand](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/HAND.png)|PISTON![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/piston.jpg)|!ROBOTIC ARM![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/rob%20arm.png)|SPINNING TRAY![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/piston.jpg)|
+
+
+# CONCEPTUAL DESIGNS
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/V%20DESIGN1.jpg)
+
+DESIGN-1
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/U%20DESIGN%202.jpg)
+
+DESIGN 2
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/V%20DESIGN%203.jpg)
+
+DESIGN 3
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/S%20DESIGN%205.jpg)
+
+DESIGN 4
+
+
