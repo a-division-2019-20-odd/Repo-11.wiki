@@ -1,3 +1,7 @@
+## Problem Definition Version 1.3
+Design a chocolate wrapping machine which is automatic ,user friendly,portable,eco friendly, safe to use and the cost of the machine should not cost more than 4000 rs and should have dimension of2x4x2 in feet and should use 0.5mm thick wrapping material and should perform twist wrapping functionality . the machine should be able to sense the paper & cut the paper at predefined areas properly&precisely and should wrap the chocolate with good firmness and should produce the beep sound after completion of the task.
+
+
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/BC.png)
 ## fuctions:
 1)storage of chocolate
