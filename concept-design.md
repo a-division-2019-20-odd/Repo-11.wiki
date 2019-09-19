@@ -31,5 +31,6 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 | |                        |LED indication|
 | |                        |drawing the chocolate|
 |2|getting pre-cut wrapping material|            |
-| |                                 |wrapping the chocolate dispensing the chocolate|
-| |collectingthe chocolate|                        |
+| |                                 |wrapping the chocolate |
+|||dispensing the chocolate|
+|3|collectingthe chocolate
