@@ -34,3 +34,6 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 | |                                 |wrapping the chocolate |
 |||dispensing the chocolate|
 |3|collectingthe chocolate
+
+# FUNCTION TREE
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/fun%20tree2.PNG)
