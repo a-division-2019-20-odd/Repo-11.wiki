@@ -39,7 +39,7 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/fun%20tree2.PNG)
 
 # GLASS BOX
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/glassss%20box.PNG)
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/newgb.PNG)
 
 
 # MORPHOLOGICAL CHART
@@ -56,24 +56,4 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 
 
 # CONCEPTUAL DESIGNS
-
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/V%20DESIGN1.jpg)
-
-DESIGN-1
-
-
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/U%20DESIGN%202.jpg)
-
-DESIGN 2
-
-
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/V%20DESIGN%203.jpg)
-
-DESIGN 3
-
-
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/S%20DESIGN%205.jpg)
-
-DESIGN 4
-
 
