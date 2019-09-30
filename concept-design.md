@@ -44,6 +44,30 @@ Input unit
 ||sense the chocolate|
 ||store the chocolate|
 
+PROCESSING UNIT 
+
+|user interaction |machine behaviour|
+|-----|-----|
+||drag the foil|
+||cut the foil|
+||hold the chocolate|
+||cover the foil over chocolate|
+||twist the foil|
+||wrap the chocolate|
+
+Dispensing unit
+
+
+|user interaction |machine behaviour|
+|-----|-----|
+||sense the completion of chocolate wrapping|
+||alert the user|
+||dispense the wrapped chocolate|
+|
+
+
+
+
 # FUNCTION TREE
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/fun%20tree2.PNG)
 
