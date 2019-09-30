@@ -24,16 +24,10 @@ Design a chocolate wrapping machine which is automatic ,user friendly,portable,e
 
 10)LED indication for process completition
 
-|S.No|User of interaction|System Behaviour|
-|-----|-----------------|---------------|
-|1|switching the machine on|accepting the input|
-| |                        |machine starts|
-| |                        |LED indication|
-| |                        |drawing the chocolate|
-|2|getting pre-cut wrapping material|            |
-| |                                 |wrapping the chocolate |
-|||dispensing the chocolate|
-|3|collectingthe chocolate
+MAIN FUNCTIONS OF THE MACHINE 
+1-INPUT SYSTEM 
+2-PROCESSING  UNIT
+3-DISPENSING UNIT
 
 # FUNCTION TREE
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/fun%20tree2.PNG)
