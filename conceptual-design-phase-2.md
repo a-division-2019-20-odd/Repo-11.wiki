@@ -26,6 +26,9 @@
 |-score|4|0|6|14|
 |total|27|0|16|7|
 ### The best concept selected is design 1 i.e single twist wrapping.
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123421.jpg)
+
+
 
 # Clustring of subfunctions and functions in glass box and function tree
 
