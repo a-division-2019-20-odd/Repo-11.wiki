@@ -63,7 +63,11 @@ Dispensing unit
 ||sense the completion of chocolate wrapping|
 ||alert the user|
 ||dispense the wrapped chocolate|
-|
+|Collect the chocolate||
+|switch off|take the input|
+||read the input|
+||off the system |
+
 
 
 
@@ -85,7 +89,7 @@ Dispensing unit
 |5|**SENSING CHOCOLATE**|IR SENSOR![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ir%20sensor.jpg)|TOUCH SENSOR![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/toch%20sensor.jpg)|COLOR SENSOR![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/color%20sensor.jpg)|IR SENSOR![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ir%20sensor.jpg)|
 |6|**WRAPPING CHOCOLATE**|TWIST WRAPPING|HEAT SEALING|GLUING|SEALING|
 |7|**INDICATION OF PROCESS COMPLETION**|LED![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/LED.jpg)|BEEP![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/beep.png)|BUZZER![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/BUzzer.jpg)|ALARM![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/alarm.jpg)|
-|8|**UNLOADING OF WRAPPED MATERIAL**|HAND![hand](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/HAND.png)|PISTON![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/piston.jpg)|!ROBOTIC ARM![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/rob%20arm.png)|SPINNING TRAY![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/piston.jpg)|
+|8|**UNLOADING OF WRAPPED MATERIAL**|HAND![hand](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/HAND.png)|PISTON![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/piston.jpg)|!ROBOTIC ARM![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/rob%20arm.png)|SPINNING TRAY|
 
 
 # CONCEPTUAL DESIGNS
