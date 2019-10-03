@@ -30,3 +30,8 @@
 # Clustring of subfunctions and functions in glass box and function tree
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/chocolate%20wrapping%201.png)
+
+# component hierarchy
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/DOC1.png)
+
