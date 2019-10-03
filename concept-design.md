@@ -94,6 +94,26 @@ Dispensing unit
 
 # CONCEPTUAL DESIGNS
 
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123421.jpg)
+
+## Mean 1
+
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123341.jpg)
+
+## Mean 2
+
+
+
+
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123354.jpg)
 
-Mean 1
+## mean 3
+
+
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123407.jpg)
+
+## mean 4
