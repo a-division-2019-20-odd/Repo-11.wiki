@@ -94,3 +94,6 @@ Dispensing unit
 
 # CONCEPTUAL DESIGNS
 
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123354.jpg)
+
+Mean 1
