@@ -33,26 +33,26 @@
 
 | Design no|Objectives|score given|justification|
 | ---------|----------|-----------|-------------|
-|   1      | Safety   |    18   |             |
-|          |  User friendly| 8  |             |
-|          | Portability|  0      |             |
-|          | Semi automatic|  5  |             |
-|          | Cost          |   4  |             |
+|   1      | Safety   |    18   |no heating techniques are used so more safer             |
+|          |  User friendly| 8  |only one command completes the process|
+|          | Portability|  0      |equippments are placed externally so less portable|
+|          | Semi automatic|  5  | process is fully automatic in the 1st machine            |
+|          | Cost          |   -4  | dc motors are more so cost may be little more            |
 |    2     | safety        |  Datum    |             |
 |          |  User friendly| Datum     |             |
 |          | Portabilty    | Datum     |             |
 |          | Semi automatic| Datum     |             |
 |          | Cost          | Datum     |             |
-|     3    |  Safety       |   -9       |             |
-|          | User friendly |    8       |             |
-|          | Portabilty    |    0       |             |
-|          | Semi automatic|     -5      |             |
-|          | Cost          |    4     |             |
-|    4     | Safety        |    -9        |             |
-|          | User friendly |     +8       |             |
-|          | Portabilty    |      +7      |             |
-|          | Semi automatic|     +5       |             |
-|          | Cost          |     -4       |             |
+|     3    |  Safety       |   -9       |less safer because heating bar is used   |
+|          | User friendly |    8       |machine works easily|
+|          | Portabilty    |    0       | less portable|
+|          | Semi automatic|     -5      |we have to use human power to load the chocolate|
+|          | Cost          |    4     |only the expense is for heating bar|           
+|   4     | Safety        |    -9        |     heating bar is used so not safe        |
+|          | User friendly |     +8       | machine esier for work|
+|          | Portabilty    |      +7      |     machine is more portable becuse of use of standard components        |
+|          | Semi automatic|     +5       |        ther is no human power required for loading of materials     |
+|          | Cost          |     -4       |cost is more because of use of standard compounds |
 
 
 
@@ -79,24 +79,18 @@
 |interaction|sub system 2|sub system 3|sub system 4|
 |----|----|----|----|
 |energy interaction|yes|yes|yes|
-|----|----|----|----|
 |data interaction|yes|no|no|
-|----|----|----|---|
 |material interaction|no|no|no|
-|----|----|----|----|
 |special interaction|yes|no|no|
-|----|----|----|----|
+
 
 ## 2.storing and processing unit
 
 |interaction|sub system 1|sub system 2|sub system 3|
 |----|----|----|----|
 |energy interaction|yes|no|no|
-|----|----|----|----|
 |data interaction|yes|yes|yes|
-|----|----|----|----|
 |material interaction|no|yes|no|
-|----|----|----|----|
 |spatial interaction|yes|yes|no|
 
 ## 3.chocolate wrapping unit
@@ -104,11 +98,8 @@
 |interaction| sub system 1|sub system 2|sub system 3|
 |----|----|----|----|
 |energy interaction|yes|no|no|
-|----|----|----|----|
 |data interaction|yes|yes|yes|
-|----|----|----|----|
 |material interaction|no|yes|yes|
-|----|----|----|----|
 |spatial interaction|no|yes|yes|
 
 ## 4.process complection unit
@@ -116,11 +107,8 @@
 |interaction|sub system 1|sub system 2|sub system 3|
 |----|----|----|----|
 |energy interaction|yes|no|no|
-|----|----|----|----|
 |data interaction| no|no|no|
-|----|----|----|----|
 |material interaction|no|no|yes|
-|----|----|----|----|
 |spactial interaction|no|no|yes|
 
 
