@@ -33,26 +33,26 @@
 
 | Design no|Objectives|score given|justification|
 | ---------|----------|-----------|-------------|
-|   1      | Safety   |    ++     |             |
-|          |  User friendly| +    |             |
+|   1      | Safety   |    18   |             |
+|          |  User friendly| 8  |             |
 |          | Portability|  0      |             |
-|          | Semi automatic|  +  |             |
-|          | Cost          |  -   |             |
+|          | Semi automatic|  5  |             |
+|          | Cost          |   4  |             |
 |    2     | safety        |  Datum    |             |
 |          |  User friendly| Datum     |             |
 |          | Portabilty    | Datum     |             |
 |          | Semi automatic| Datum     |             |
 |          | Cost          | Datum     |             |
-|     3    |  Safety       |   +        |             |
-|          | User friendly |    +       |             |
+|     3    |  Safety       |   -9       |             |
+|          | User friendly |    8       |             |
 |          | Portabilty    |    0       |             |
-|          | Semi automatic|    -       |             |
-|          | Cost          |    +       |             |
-|    4     | Safety        |    -        |             |
-|          | User friendly |     +       |             |
-|          | Portabilty    |      +      |             |
-|          | Semi automatic|     +       |             |
-|          | Cost          |     -       |             |
+|          | Semi automatic|     -5      |             |
+|          | Cost          |    4     |             |
+|    4     | Safety        |    -9        |             |
+|          | User friendly |     +8       |             |
+|          | Portabilty    |      +7      |             |
+|          | Semi automatic|     +5       |             |
+|          | Cost          |     -4       |             |
 
 
 
