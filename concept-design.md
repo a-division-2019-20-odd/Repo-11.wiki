@@ -73,8 +73,7 @@ Dispensing unit
 
 
 # FUNCTION TREE
-![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/fun%20tree2.PNG)
-
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/34.png)
 # GLASS BOX
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/newgb.PNG)
 
