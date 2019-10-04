@@ -29,6 +29,34 @@
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123421.jpg)
 
 
+# Justification chart
+
+| Design no|Objectives|score given|justification|
+| ---------|----------|-----------|-------------|
+|   1      | Safety   |    ++     |             |
+|          |  User friendly| +    |             |
+|          | Portability|  0      |             |
+|          | Semi automatic|  +  |             |
+|          | Cost          |  -   |             |
+|    2     | safety        |  Datum    |             |
+|          |  User friendly| Datum     |             |
+|          | Portabilty    | Datum     |             |
+|          | Semi automatic| Datum     |             |
+|          | Cost          | Datum     |             |
+|     3    |  Safety       |   +        |             |
+|          | User friendly |    +       |             |
+|          | Portabilty    |    0       |             |
+|          | Semi automatic|    -       |             |
+|          | Cost          |    +       |             |
+|    4     | Safety        |    -        |             |
+|          | User friendly |     +       |             |
+|          | Portabilty    |      +      |             |
+|          | Semi automatic|     +       |             |
+|          | Cost          |     -       |             |
+
+
+
+
 
 # Clustring of subfunctions and functions in glass box and function tree
 
