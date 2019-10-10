@@ -83,33 +83,60 @@
 |material interaction|no|no|no|
 |special interaction|yes|no|no|
 
+**justification**
+
+1-energy flow will takes from sub system 1 to all the remaining sub systems
+2-data interaction to continue the process will takes from sub system 1 to sub system 2
+3- there is no material interaction from sub system 1 to remaining sub systems  
+
 
 ## 2.storing and processing unit
 
-|interaction|sub system 1|sub system 2|sub system 3|
+|interaction|sub system 1|sub system 3|sub system 4|
 |----|----|----|----|
 |energy interaction|yes|no|no|
 |data interaction|yes|yes|yes|
 |material interaction|no|yes|no|
 |spatial interaction|yes|yes|no|
 
+**justification**
+1-energy interaction takes between sub system 1 and sub system 2
+2-datat interaction takes from sub system 2 to remaining sub systems that to continue the process
+3-chocolate and wrapping foil flow is there between sub system 2 and sub system 3
+
+
+
+
 ## 3.chocolate wrapping unit
 
-|interaction| sub system 1|sub system 2|sub system 3|
+|interaction| sub system 1|sub system 2|sub system 4|
 |----|----|----|----|
 |energy interaction|yes|no|no|
 |data interaction|yes|yes|yes|
 |material interaction|no|yes|yes|
 |spatial interaction|no|yes|yes|
 
+**justification**
+
+1-energy is taken from sub system 1
+2-there is datat interaction between all the sub systems to continue the process
+3-sub system 3 receives chocolate and foil from sub system 2 and gives out the wrapped chocolate to sub system 4 
+
 ## 4.process complection unit
  
 |interaction|sub system 1|sub system 2|sub system 3|
 |----|----|----|----|
 |energy interaction|yes|no|no|
-|data interaction| no|no|no|
+|data interaction| no|no|yes|
 |material interaction|no|no|yes|
 |spactial interaction|no|no|yes|
+
+**justification**
+
+1-receives energy from sub system 1
+2-takes data to complete the process from sub system 3
+3-receives the wrapped chocolate from sub system 3
+
 
 
 
