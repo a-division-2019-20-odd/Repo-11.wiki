@@ -1,10 +1,25 @@
 # FLOW CHART
 
+## subsystem-2
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/flowchart2.PNG)
+
+## full flow chart
+
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/SS.PNG)
 
 
 # CIRCUIT DIAGRAM
 
+## subsystem-2
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/subsystem22.PNG)
+
+## subsystem-3
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/subsystem3.fzz.PNG)
+
+## full circuit
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/12345.jfif)
 
