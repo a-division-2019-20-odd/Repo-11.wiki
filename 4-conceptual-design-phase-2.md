@@ -25,7 +25,7 @@
 |+score|31|0|13|21|
 |-score|4|0|15|14|
 |total|27|0|-2|7|
-### The best concept selected is design 1 i.e single twist wrapping.
+### The best concept selected is design 1 i.e HEAT SEAL wrapping.
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191003_123421.jpg)
 
 
