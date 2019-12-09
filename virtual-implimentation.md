@@ -102,4 +102,7 @@ subsystem-3
 
 FINAL BILL OF MATERIALS
 
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191209_075325.jpg)
+
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191209_075338.jpg)
+
