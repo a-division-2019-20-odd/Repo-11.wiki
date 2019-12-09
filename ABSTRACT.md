@@ -10,4 +10,6 @@ The main process that we used for packaging of chocolate is heat sealing process
 For heat sealing purpose we have used nichrome wire.when nichrome wire is supplied with electricity it produces heat energy which we have used for heat sealing. 
 In our machine we can pack one chocolate per one packing process.
 
-Future scope of the project 
+## Future scope of the project 
+
+this prototype can be modified and can be made tov run continuously without the stop.since it packs the chocolates individually there is no problem of weighing the particular mass and adding the chocolates int pouch.
