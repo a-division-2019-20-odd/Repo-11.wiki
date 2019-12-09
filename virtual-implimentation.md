@@ -30,6 +30,10 @@ SUBSYSTEM 4-SIDDHANT BALVANTI
 
 # CIRCUIT DIAGRAM
 
+## subsystem-1
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191209_074541.jpg)
+
 ## subsystem-2
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/subsystem22.PNG)
@@ -37,6 +41,10 @@ SUBSYSTEM 4-SIDDHANT BALVANTI
 ## subsystem-3
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/subsystem3.fzz.PNG)
+
+## sub system-4
+
+![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191209_074541.jpg)
 
 ## full circuit
 
