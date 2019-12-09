@@ -106,3 +106,14 @@ FINAL BILL OF MATERIALS
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/20191209_075338.jpg)
 
+
+
+3D MODLING LINKS
+
+
+[https://github.com/a-division-2019-20-odd/Repo-11/blob/master/31bffc4b-3dbf-47b5-93de-129093f89660.jpg]
+
+
+
+
+[https://github.com/a-division-2019-20-odd/Repo-11/blob/master/full.jpg](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/full.jpg)
